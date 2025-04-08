@@ -4,7 +4,7 @@ go 1.22
 
 require (
 	github.com/apache/beam/sdks/v2 v2.55.0
-	github.com/golang/glog v1.2.0
+	github.com/golang/glog v1.2.4
 	github.com/google/differential-privacy/go/v3 v3.0.0
 	github.com/google/go-cmp v0.6.0
 	gonum.org/v1/plot v0.14.0
